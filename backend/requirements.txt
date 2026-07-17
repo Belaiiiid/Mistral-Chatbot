@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mistralai>=1.0.0
+faiss-cpu
+numpy
+python-multipart
+pypdf
