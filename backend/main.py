@@ -20,7 +20,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY", "2QRFCcPaUcDIyDPk7kD2ZXr2FsPKqGk2")
+MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY", "")
 client = Mistral(api_key=MISTRAL_API_KEY) if MISTRAL_API_KEY else None
 
 # In-memory FAISS DB
